@@ -17,3 +17,7 @@ I'm not entirely sure what we would share here, but for starters, I would like t
 [QuokkaJS](https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode)
 
 ![quokkascreenshot](https://quokkajs.com/assets/img/main-video.gif)
+
+---
+
+Some changes
