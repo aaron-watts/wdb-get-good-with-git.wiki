@@ -51,10 +51,10 @@ Back in the original GitHub repo (not your forked version), click on the 'Code' 
 
 You can check the remote has been added by using the `-v`/`--verbose` flag:
 
-```bash
+```shell session
 your-username@host:~/dev/wdb-get-good-with-git $ git remote -v
-origin	git@github.com:your-username/wdb-get-good-with-git.git (fetch)
-origin	git@github.com:your-username/wdb-get-good-with-git.git (push)
+origin	    git@github.com:your-username/wdb-get-good-with-git.git (fetch)
+origin	    git@github.com:your-username/wdb-get-good-with-git.git (push)
 upstream	https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
 upstream	https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 
