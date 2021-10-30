@@ -117,7 +117,7 @@ git clone https://github.com/jjaimealeman/wdb-get-good-with-git.wiki.git
 3. Your forked repo's *wiki* will have it's own remote address, it only provides https but it isn't too complicated to change it to SSH. On your local machine, copy the following command in to the command line while in the cloned ***wiki*** repo, making sure to switch `<your-username>` with your username:
 
 ```
-git remote add fork https://github.com/<your-username>/wdb-get-good-with-git.wiki.git
+git remote add fork git@github.com:your-username/wdb-get-good-with-git.wiki.git
 ```
 
 4. We can now push any changes to our own repo wiki using the `-f`/`--force` flag:
